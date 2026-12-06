@@ -8,14 +8,14 @@
     "androidCxxLibName": "nitroapplepcc"
   },
   "autolinking": {
-    "NitroApplePcc": {
+    "ApplePcc": {
       "ios": {
         "language": "swift",
-        "implementationClassName": "NitroApplePcc"
+        "implementationClassName": "HybridApplePcc"
       },
       "android": {
         "language": "kotlin",
-        "implementationClassName": "NitroApplePcc"
+        "implementationClassName": "HybridApplePcc"
       }
     }
   },
