@@ -1,0 +1,23 @@
+{
+  "cxxNamespace": ["nitroapplepcc"],
+  "ios": {
+    "iosModuleName": "NitroApplePcc"
+  },
+  "android": {
+    "androidNamespace": ["nitroapplepcc"],
+    "androidCxxLibName": "nitroapplepcc"
+  },
+  "autolinking": {
+    "NitroApplePcc": {
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "NitroApplePcc"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "NitroApplePcc"
+      }
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
