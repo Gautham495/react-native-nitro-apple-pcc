@@ -1,7 +1,7 @@
 {
   "name": "react-native-nitro-apple-pcc",
   "version": "1.0.3",
-  "description": "Apple PCC",
+  "description": "React Native Nitro Module for Apple Private Cloud Compute (Foundation Models, iOS 27+): server-side Apple Intelligence with a 32K context window and reasoning levels.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
   "exports": {
